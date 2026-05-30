@@ -1,4 +1,4 @@
-# 🎮 CloudNest
+# 🎮 NestClo
 
 Cloud File Sharing Platform built using MERN Stack and DevOps tools.
 
@@ -6,7 +6,7 @@ Cloud File Sharing Platform built using MERN Stack and DevOps tools.
 
 # 🚀 Project Overview
 
-CloudNest is a secure cloud file sharing platform where users can:
+NestClo is a secure cloud file sharing platform where users can:
 
 - Register and Login
 - Upload Files
@@ -74,7 +74,7 @@ The project also demonstrates DevOps concepts using Docker, Docker Compose, Jenk
 # 📂 Folder Structure
 
 ```bash
-CloudNest/
+NestClo/
 │
 ├── backend/
 │   ├── middleware/
@@ -213,7 +213,7 @@ Dashboard Access
 
 # 🎮 UI Theme
 
-CloudNest uses a Minecraft-inspired design:
+NestClo uses a Minecraft-inspired design:
 - block-based layout
 - retro gaming feel
 - pixel-like buttons
